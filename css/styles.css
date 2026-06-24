@@ -130,11 +130,11 @@ h4 a:hover {
 
 body {
   padding-top: 50px;
-  text-align: justify;
+  text-align: left;
 }
 .starter-template {
   padding: 40px 15px;
-  text-align: justify;
+  text-align: left;
 }
 
 #sideinfo {
@@ -278,7 +278,7 @@ body {
 /* Academic paragraphs - better spacing */
 p {
     margin-bottom: 12px;
-    text-align: justify;
+    text-align: left;
 }
 
 /* Academic lists */
